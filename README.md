@@ -1,5 +1,7 @@
 # Databricks Human Genome Lakehouse
 
+**[View the live recruiter demo](https://jcmacmwu23.github.io/databricks-human-genome-lakehouse/)**
+
 > A scientist needs to turn thousands of raw variant calls across many samples into trustworthy, comparable answers — which calls are real, how common each variant is, and which ones bear on health — without inspecting every one by hand.
 
 This project meets that need with a **Databricks lakehouse on AWS**: **Glow** parses raw VCFs into query-ready **Delta** tables so the scientist works with structured variants instead of files; a **Lakeflow Declarative Pipeline** advances the data through **bronze → silver → gold**, and its **expectations** enforce the QC judgments (FILTER, QUAL, depth, genotype quality) automatically, so untrustworthy calls are quarantined and *counted* rather than eyeballed; **Unity Catalog** governs who can see which data; the gold marts answer the "how common" and "which ones matter" questions directly (allele frequency, per-sample QC, pathogenic variants); and **Terraform** makes the whole environment reproducible and disposable.
