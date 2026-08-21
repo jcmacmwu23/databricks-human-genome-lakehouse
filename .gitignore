@@ -1,0 +1,39 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+!*.tfvars.example
+override.tf
+override.tf.json
+.terraformrc
+terraform.rc
+
+# Secrets / creds
+*.pem
+.env
+.databrickscfg
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Local PySpark demo outputs
+local_output/
+
+# Personal planning and handoff notes (not part of the public portfolio)
+HANDOFF.md
+docs/handoff.md
+JOB_SEARCH_LAUNCH_PLAN.md
+LOCAL_PROCESSING_SUMMARY.md
+
+# Temporary site-starter workspace; the public GitHub Pages demo is docs/index.html
+site/
+
+# Data (never commit real genomic data)
+data/**/*.vcf
+data/**/*.vcf.gz
+data/**/*.bcf
+# ...except the tiny synthetic demo cohort (safe, reproducible)
+!data/sample/cohort.vcf

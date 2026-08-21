@@ -1,0 +1,2 @@
+# Local-only runner for the portfolio demo. Databricks supplies Spark in production.
+pyspark>=3.5,<4.0

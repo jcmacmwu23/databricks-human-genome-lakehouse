@@ -1,0 +1,8 @@
+# Copy to terraform.tfvars (gitignored) and fill in. Secrets go in ENV, not here.
+aws_region     = "us-west-1"
+prefix         = "genome-lh"
+workspace_name = "genome-lakehouse"
+
+# databricks_account_id is required. Prefer the environment variable instead of
+# putting it here:  export TF_VAR_databricks_account_id="xxxxxxxx-xxxx-..."
+# databricks_account_id = "REPLACE_ME"
